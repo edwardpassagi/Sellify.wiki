@@ -1,9 +1,9 @@
-Manual Test Plan:
+# Sellify Full Tests
 
-# Authentication:
+## Authentication:
 Refer to `Authorization Frontend` Manual Test<br>
 
-# Homepage & New Listing
+## Homepage & New Listing
 @test 1.1: homepage renders all listings that are currently active (status="LISTING") and are not created by the current user <br>
 @test 1.2: `New Listing` page allows user to fill out a form for a new listing<br>
 @test 1.3: Shows successful alert when new listing is successfully created<br>
@@ -20,7 +20,7 @@ Refer to `Authorization Frontend` Manual Test<br>
 <img src="https://user-images.githubusercontent.com/36777571/197905867-14eb3f12-7edc-4436-85a8-52f7d1857a1a.png" alt="drawing" width="300"/>
 <img src="https://user-images.githubusercontent.com/36777571/197905878-f4a9c616-b5a2-4670-a3ab-885971a6a473.png" alt="drawing" width="300"/>
 
-# History & Listing Modification
+## History & Listing Modification
 @test 2.1: `History` tab contains all listings that belong to the user & all the listings that the user is interested in <br>
 @test 2.2: Clicking on any card will show a manager view of that listing <br>
 @test 2.3: User can edit their listing with the form element be filled with the current listing's appropriate values<br>
@@ -35,7 +35,7 @@ Refer to `Authorization Frontend` Manual Test<br>
 <img src="https://user-images.githubusercontent.com/36777571/197906438-2e836832-2081-4311-a738-da485b9c6218.png" alt="drawing" width="300"/>
 <img src="https://user-images.githubusercontent.com/36777571/197906447-2e134a90-b42b-4833-957d-8d47857ff9b6.png" alt="drawing" width="300"/>
 
-# Profile
+## Profile
 @test 3.1: `Profile` page shows the current user's `name`<br>
 @test 3.2: Clicking `Log Out` will log user out of their session<br>
 <br>
